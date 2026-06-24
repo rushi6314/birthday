@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-surprise">
+  <canvas class="confetti" data-confetti></canvas>
+  <header class="site-header">
+    <a class="brand" href="index.html">Birthday Wish</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="wishes.html">Wishes</a>
+      <a aria-current="page" href="surprise.html">Surprise</a>
+    </nav>
+  </header>
+
+  <main class="surprise-wrap">
+    <section class="gift-stage">
+      <div class="gift-box" data-gift>
+        <div class="gift-lid"></div>
+        <div class="gift-ribbon"></div>
+        <div class="gift-body"></div>
+      </div>
+      <div class="surprise-message" data-surprise-message>
+        <p class="eyebrow">Your secret message</p>
+        <h1>Keep shining, <span data-person-name>birthday star</span>.</h1>
+        <p>May this birthday be the first page of a year that feels generous, exciting, peaceful, and completely yours.</p>
+      </div>
+      <div class="cake-reveal" aria-label="Birthday cake">
+        <div class="cake">
+          <div class="flame"></div>
+          <div class="candle"></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="plate"></div>
+        </div>
+      </div>
+      <button class="button primary" type="button" data-open-gift>Open gift</button>
+      <a class="button ghost" href="index.html">Start again</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
